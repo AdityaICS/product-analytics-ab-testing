@@ -1,0 +1,47 @@
+## Online Retail Dataset for A/B Testing
+
+### Dataset Source
+UCI Machine Learning Repository: https://archive.ics.uci.edu/dataset/352/online+retail
+Alternative Kaggle: https://www.kaggle.com/datasets/vijayuv/onlineretail
+
+### Description
+Transactional data from a UK-based online retail company (2010-2011). Ideal for product analytics, funnel analysis, and simulating A/B testing scenarios for conversion optimization.
+
+### File
+- online_retail.xlsx or online_retail.csv
+
+### Download Instructions
+1. Visit the UCI link or Kaggle above
+2. Download the dataset file
+3. Convert to CSV if needed: online_retail.csv
+4. Place in this /data directory
+
+### Dataset Features
+- **InvoiceNo**: Invoice number (unique per transaction)
+- **StockCode**: Product code  
+- **Description**: Product name
+- **Quantity**: Quantity of each product per transaction
+- **InvoiceDate**: Invoice date and time
+- **UnitPrice**: Unit price in GBP (£)
+- **CustomerID**: Unique customer identifier
+- **Country**: Customer country
+
+### Data Size
+- **541,909 transactions**
+- **4,372 unique customers**
+- **4,070 unique products**
+- **Time Period**: 12/01/2010 to 12/09/2011
+
+### Use Case for A/B Testing
+We'll simulate an A/B test scenario:
+- **Hypothesis**: New checkout flow increases conversion rate
+- **Control Group**: Customers with CustomerID ending in even numbers
+- **Treatment Group**: Customers with CustomerID ending in odd numbers
+- **Metrics**: Conversion rate, revenue per visitor, average order value
+
+### Analysis Focus
+1. Funnel analysis (browse → cart → purchase)
+2. A/B test statistical significance
+3. User engagement metrics
+4. Conversion rate optimization
+5. Revenue impact analysis
